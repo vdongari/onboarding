@@ -1,0 +1,19 @@
+# Node/React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+*.log
+
+# Java/Spring Boot
+backend/target/
+*.iml
+backend/.idea/
+backend/.project
+backend/.classpath
+backend/.settings/
+
+# OS / misc
+.DS_Store
+.env
+*.env
+*.zip
